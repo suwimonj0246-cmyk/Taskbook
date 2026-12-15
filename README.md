@@ -34,6 +34,21 @@ Vendor quote for servo >Boss !+3
 
 ---
 
+## 0. ใช้บนเครื่อง Windows ของตัวเอง (ง่ายสุด)
+
+1. ติดตั้ง **Python** จาก python.org (ตอนติดตั้งติ๊ก *Add python.exe to PATH*) และ **Git for Windows** จาก git-scm.com
+2. เปิด Command Prompt แล้วสั่ง
+   ```
+   cd %USERPROFILE%\Documents
+   git clone https://github.com/suwimonj0246-cmyk/Taskbook.git
+   ```
+   (ครั้งแรกจะเด้งหน้าล็อกอิน GitHub ให้กด *Sign in with your browser*)
+3. เปิดโฟลเดอร์ `Documents\Taskbook` แล้ว **ดับเบิลคลิก `start-windows.bat`** → เบราว์เซอร์จะเปิด http://localhost:8000 ให้เอง
+4. ปิดหน้าต่างดำเพื่อหยุดแอป · ข้อมูลเก็บใน `Taskbook\data\taskbook.db` (ไม่หายเมื่อปิด)
+5. มีเวอร์ชันใหม่ → ดับเบิลคลิก `update-windows.bat` แล้วเปิด `start-windows.bat` ใหม่
+
+> สำรองข้อมูล: คัดลอกไฟล์ `data\taskbook.db` เก็บไว้ หรือใช้ Settings → Export JSON
+
 ## 1. ทดลองบนเครื่องตัวเอง (ไม่ใช้ Docker)
 
 ```bash
