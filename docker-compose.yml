@@ -1,0 +1,23 @@
+services:
+  taskbook:
+    build: .
+    container_name: taskbook
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - taskbook-data:/data
+
+  # Optional: Cloudflare Tunnel in the same compose (see README section 4)
+  # Uncomment after you put TUNNEL_TOKEN in .env
+  # cloudflared:
+  #   image: cloudflare/cloudflared:latest
+  #   restart: unless-stopped
+  #   command: tunnel --no-autoupdate run
+  #   environment:
+  #     - TUNNEL_TOKEN=${TUNNEL_TOKEN}
+  #   depends_on: [taskbook]
+
+volumes:
+  taskbook-data:

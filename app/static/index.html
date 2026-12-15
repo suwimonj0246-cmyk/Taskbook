@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>TaskBook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Sarabun:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📒 TaskBook</div>
+    <nav id="nav">
+      <a href="#/dashboard" data-v="dashboard">Dashboard</a>
+      <a href="#/tasks" data-v="tasks">Tasks</a>
+      <a href="#/calendar" data-v="calendar">Calendar</a>
+      <a href="#/projects" data-v="projects">Projects</a>
+      <a href="#/settings" data-v="settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="view" class="paper"></main>
+
+  <button id="fab" class="fab" title="Quick add">＋</button>
+  <div id="modal" class="modal hidden"><div class="modal-card" id="modal-card"></div></div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
