@@ -39,7 +39,7 @@ Vendor quote for servo >Boss !+3
 ```bash
 pip install -r requirements-dev.txt
 pytest -q                                 # ควรผ่านทั้ง 4 test
-uvicorn app.main:app --reload --port 8000
+python3 -m uvicorn app.main:app --reload --port 8000
 ```
 เปิด http://localhost:8000 (ถ้าไม่ตั้ง `APP_PASSWORD` จะไม่มีหน้า login)
 
